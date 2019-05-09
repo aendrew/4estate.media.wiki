@@ -1,12 +1,12 @@
 The following instances are currently either <abbr title="Users won't appear in the federated timeline but can still be followed">silenced</abbr> or <abbr title="Users are permanently blocked and aren't follow-able">suspended</a>:
 
 * baraag.net _(silenced)_
-  NSFW instance that tends to post a lot of fetish-y content without CWs.
+  * NSFW instance that tends to post a lot of fetish-y content without CWs.
 * mingxingsex.com _(suspended)_
-  Generally seems like a sexbot instance.
+  * Generally seems like a sexbot instance.
 * wxw.moe _(silenced)_
-  Mostly a lot of un-CW'd anime content.
+  * Mostly a lot of un-CW'd anime content.
 * pokemon.men _(suspended)_
-  Seems pretty spammy.
+  * Seems pretty spammy.
 * newjack.city _(suspended)_
-  Seems pretty spammy.
+  * Seems pretty spammy.
